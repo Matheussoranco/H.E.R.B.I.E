@@ -1,0 +1,70 @@
+# Upstream vendored material (not tracked)
+RP1_firmware-main/
+RP1_hardware-main/
+*.zip
+
+# Build artifacts
+build/
+out/
+dist/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.a
+*.so
+*.dll
+*.lib
+*.exp
+*.pdb
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.cmake
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.vs/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+.tox/
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+temp/
