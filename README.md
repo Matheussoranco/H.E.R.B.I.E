@@ -41,18 +41,16 @@ H.E.R.B.I.E. is a personal research workspace for experimenting with the **RoboP
 ```
 H.E.R.B.I.E/
 ├── .gitignore          # Ignores upstream vendored dirs, build artifacts, OS/IDE junk
+├── CITATION.cff        # Citation metadata (upstream RP1)
+├── CONTRIBUTING.md     # Commit & contribution security rules
 ├── LICENSE             # GPL-3.0 (inherited from upstream RP1)
 ├── README.md           # This file
 ├── README.zh-CN.md     # Chinese translation (upstream)
-├── CITATION.cff        # Citation metadata (upstream)
-├── assets/             # Documentation images (upstream)
-├── experiments/        # Local experiments (added by this repo)
-│   ├── firmware/       # Firmware modifications
-│   ├── hardware/       # Hardware modifications
-│   ├── control/        # Control/learning experiments
-│   └── sim/            # Simulation configs
-└── docs/               # Local documentation, design notes
+├── SECURITY.md         # Vulnerability reporting policy
+└── assets/             # Documentation images (upstream)
 ```
+
+Planned (not yet created): `experiments/` (`firmware/`, `hardware/`, `control/`, `sim/`) and `docs/` (design notes, `upstream-versions.md`) will be added as local work begins.
 
 > **Note:** The directories `RP1_firmware-main/` and `RP1_hardware-main/` are **explicitly ignored** (see `.gitignore`). They are upstream source trees vendored locally for reference and build purposes. Do not commit them. If you need to track upstream at a specific commit, use a submodule or document the commit hash in `docs/upstream-versions.md`.
 

@@ -2,6 +2,8 @@
 
 Obrigado pelo interesse em contribuir!
 
+> **Nota:** O H.E.R.B.I.E. é um workspace de pesquisa pessoal e, no momento, **não aceita issues nem pull requests externos** — contribuições ao RP1 devem ser enviadas aos repositórios upstream (consulte a seção *Contact* do `README.md`). Este documento registra os padrões de commit e de segurança seguidos pelo mantenedor e passa a valer como guia caso o repositório venha a aceitar contribuições.
+
 ## Fluxo
 
 1. Abra uma issue descrevendo o bug, a sugestão ou a funcionalidade antes de começar trabalho grande.
